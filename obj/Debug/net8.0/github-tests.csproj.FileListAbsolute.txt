@@ -1,0 +1,14 @@
+C:\Users\Ben Roberts\Documents\Code\Personal\github-tests\bin\Debug\net8.0\github-tests.exe
+C:\Users\Ben Roberts\Documents\Code\Personal\github-tests\bin\Debug\net8.0\github-tests.deps.json
+C:\Users\Ben Roberts\Documents\Code\Personal\github-tests\bin\Debug\net8.0\github-tests.runtimeconfig.json
+C:\Users\Ben Roberts\Documents\Code\Personal\github-tests\bin\Debug\net8.0\github-tests.dll
+C:\Users\Ben Roberts\Documents\Code\Personal\github-tests\bin\Debug\net8.0\github-tests.pdb
+C:\Users\Ben Roberts\Documents\Code\Personal\github-tests\obj\Debug\net8.0\github-tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ben Roberts\Documents\Code\Personal\github-tests\obj\Debug\net8.0\github-tests.AssemblyInfoInputs.cache
+C:\Users\Ben Roberts\Documents\Code\Personal\github-tests\obj\Debug\net8.0\github-tests.AssemblyInfo.cs
+C:\Users\Ben Roberts\Documents\Code\Personal\github-tests\obj\Debug\net8.0\github-tests.csproj.CoreCompileInputs.cache
+C:\Users\Ben Roberts\Documents\Code\Personal\github-tests\obj\Debug\net8.0\github-tests.dll
+C:\Users\Ben Roberts\Documents\Code\Personal\github-tests\obj\Debug\net8.0\refint\github-tests.dll
+C:\Users\Ben Roberts\Documents\Code\Personal\github-tests\obj\Debug\net8.0\github-tests.pdb
+C:\Users\Ben Roberts\Documents\Code\Personal\github-tests\obj\Debug\net8.0\github-tests.genruntimeconfig.cache
+C:\Users\Ben Roberts\Documents\Code\Personal\github-tests\obj\Debug\net8.0\ref\github-tests.dll
