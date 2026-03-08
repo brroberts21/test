@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("github-tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+45edcce0e52bc764478d56e80073966024723fb4")]
 [assembly: System.Reflection.AssemblyProductAttribute("github-tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("github-tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

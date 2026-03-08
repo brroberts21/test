@@ -12,3 +12,4 @@ C:\Users\Ben Roberts\Documents\Code\Personal\github-tests\obj\Debug\net8.0\refin
 C:\Users\Ben Roberts\Documents\Code\Personal\github-tests\obj\Debug\net8.0\github-tests.pdb
 C:\Users\Ben Roberts\Documents\Code\Personal\github-tests\obj\Debug\net8.0\github-tests.genruntimeconfig.cache
 C:\Users\Ben Roberts\Documents\Code\Personal\github-tests\obj\Debug\net8.0\ref\github-tests.dll
+C:\Users\Ben Roberts\Documents\Code\Personal\github-tests\obj\Debug\net8.0\github-tests.sourcelink.json
