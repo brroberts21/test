@@ -2,7 +2,7 @@
 {
     InitialMessage();
     SecondMessage();
-
+    ThirdMessage();
 }
 
 static void InitialMessage()
@@ -14,6 +14,11 @@ static void InitialMessage()
 static void SecondMessage()
 {
     Console.WriteLine("I am on a new branch now.");
+}
+
+static void ThirdMessage()
+{
+    Console.WriteLine("Suppose this is a new feature that has been added.");
 }
 
 Main();
